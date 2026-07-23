@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viral Caption & Hashtag Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1><i class="fa-solid fa-fire"></i> Viral Caption Generator</h1>
+            <p>Generate 12 diverse, high-converting caption styles instantly.</p>
+        </header>
+
+        <main class="glass-panel">
+            <div class="input-group">
+                <label for="platform">Target Platform (for hashtags)</label>
+                <div class="custom-select">
+                    <select id="platform">
+                        <option value="instagram">Instagram</option>
+                        <option value="tiktok">TikTok</option>
+                        <option value="youtube_shorts">YouTube Shorts</option>
+                        <option value="linkedin">LinkedIn</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="topic">Topic / Keywords</label>
+                <textarea id="topic" placeholder="e.g., morning coffee routine, new productivity app launch, fitness motivation..." rows="3"></textarea>
+            </div>
+
+            <div class="toggles">
+                <label class="toggle-container">
+                    <input type="checkbox" id="include-emojis" checked>
+                    <span class="checkmark"></span>
+                    Include Emojis
+                </label>
+            </div>
+
+            <button id="generate-btn" class="primary-btn">
+                <span>Generate 12 Variations</span> <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </button>
+        </main>
+
+        <section id="output-section" class="hidden">
+            <!-- Hashtags Block -->
+            <div class="glass-panel" style="margin-bottom: 2rem;">
+                <div class="output-header">
+                    <h2>Viral Hashtags</h2>
+                    <button id="copy-hashtags-btn" class="icon-btn tooltip" data-tooltip="Copy Hashtags">
+                        <i class="fa-solid fa-hashtag"></i>
+                    </button>
+                </div>
+                <div id="hashtag-output" class="text-output hashtag-text"></div>
+            </div>
+
+            <h2 class="section-title">Caption Variations</h2>
+            
+            <!-- Grid for Captions -->
+            <div id="captions-grid" class="captions-grid">
+                <!-- Javascript will populate this -->
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
